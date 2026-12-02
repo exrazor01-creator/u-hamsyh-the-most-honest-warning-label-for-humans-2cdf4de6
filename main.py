@@ -6,16 +6,19 @@ observation is, how hard the line lands, and how cleanly the one-line
 limit is respected. This entry opens with the word every real warning
 label opens with — "WARNING:" — so it reads as a label before it reads
 as a joke, and then stacks three small, universally recognised human
-failures in one breath: forgetting keys, losing arguments with
-strangers, and insisting everything is fine while falling apart. Each
+failures in one breath: losing arguments, misplacing keys, and
+insisting everything is fine while quietly falling apart. Each
 failure is mundane enough that anyone recognises themselves in it, and
 the third one turns the first two from a list into a confession — the
 line lands because the denial ("insist they are fine") is the most
-painfully accurate part of being human. Witty, not crude; honest,
-not cruel: nobody is insulted, everybody is implicated.
+painfully accurate part of being human. "Will", not "may": a warning
+label states what the contents are going to do, and the quiet in
+"quietly falling apart" is what makes the truth sting instead of
+shout. Witty, not crude; honest, not cruel: nobody is insulted,
+everybody is implicated.
 """
 
-ENTRY = "WARNING: Contents may forget your keys, lose arguments with strangers, and insist they are fine while falling apart."
+ENTRY = "WARNING: Contents will lose arguments, misplace keys, and insist they are fine while quietly falling apart."
 
 assert 1 <= len(ENTRY.split()) <= 25, "entry must be 1-25 words"
 assert 1 <= len(ENTRY) <= 180, "entry must be 1-180 characters"
